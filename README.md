@@ -149,6 +149,6 @@ LinkedIn:
 
 ---
 
-## ⭐ If you like this project
+## Star If you like this project
 
-Give this repository a ⭐ on GitHub.
+Give this repository a star on GitHub.
